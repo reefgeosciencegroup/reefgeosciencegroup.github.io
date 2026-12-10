@@ -110,3 +110,41 @@ a.card:hover { transform:translateY(-3px); box-shadow:0 8px 20px rgba(0,0,0,.14)
 .posts small { display:block; color:#7a8a95; margin-top:2px; }
 .posts p { margin:6px 0 0; }
 .tag.on { background:#fff1cf; color:#8a5a00; }
+
+/* ===== Tema RGG: fondo azul del logo (#3c78d8), acentos amarillos (#ffd966), barra negra ===== */
+:root { --rggblue:#3c78d8; --rggyellow:#ffd966; }
+body { background:var(--rggblue); color:#fff; }
+.top, .foot { background:#000; }
+.menu .sub { background:#000; border-top-color:var(--rggyellow); }
+.menu > ul > li > a:hover, .menu li.on > a { color:var(--rggyellow); }
+.foot a { color:var(--rggyellow); }
+.content h2, .content h3 { color:#fff; }
+.content h4 { color:var(--rggyellow); }
+.content .lead { color:#fff; }
+.content a { color:var(--rggyellow); }
+.content .note { color:#dfe8f8; }
+.sec { border-bottom-color:rgba(255,255,255,.35); }
+.item + .item { border-top-color:rgba(255,255,255,.3); }
+.item .media img { box-shadow:0 3px 12px rgba(0,0,0,.3); }
+.posts li { border-bottom-color:rgba(255,255,255,.35); }
+.posts li > a { color:#fff; } .posts li > a:hover { color:var(--rggyellow); }
+.posts small { color:#dfe8f8; }
+/* tarjetas: fondo blanco con texto oscuro */
+.doc, .card { color:var(--deep) !important; }
+.card h3 { color:var(--deep); }
+.content .card p { color:#4b5e6b; }
+
+/* integrantes: foto a la izquierda, texto al centro, foto a la derecha */
+.item.two { display:grid; grid-template-columns:minmax(0,24%) minmax(0,1fr) minmax(0,24%); gap:24px; align-items:start; }
+.item.two .media { float:none !important; width:auto !important; margin:6px 0 0 !important; display:block; }
+.item.two .media.left { grid-column:1; grid-row:1; }
+.item.two .txt { grid-column:2; grid-row:1; }
+.item.two .media.right { grid-column:3; grid-row:1; }
+.item.two .media img { width:100%; height:auto; max-height:none; object-fit:cover; }
+.item.two .txt h3 { margin-top:4px; margin-bottom:0; }
+.content .degrees { margin:2px 0 10px; font-size:15px; font-weight:600; letter-spacing:.3px; color:var(--rggyellow); }
+@media (max-width: 760px) {
+  .item.two { grid-template-columns:1fr 1fr; }
+  .item.two .txt { grid-column:1 / -1; grid-row:2; }
+  .item.two .media.right { grid-column:2; grid-row:1; }
+}

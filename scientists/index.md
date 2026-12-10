@@ -13,10 +13,14 @@ body_es: |
 
   <section class="sec" markdown="1">
 
-  <div class="item" markdown="1">
-  <figure class="media" markdown="0"><img src="/assets/img/7c36d62015.jpg" alt="" loading="lazy"><img src="/assets/img/6668c3a644.jpg" alt="" loading="lazy"></figure>
+  <div class="item two" markdown="1">
+  <figure class="media left" markdown="0"><img src="/assets/img/7c36d62015.jpg" alt="" loading="lazy"></figure>
+  <figure class="media right" markdown="0"><img src="/assets/img/6668c3a644.jpg" alt="" loading="lazy"></figure>
+  <div class="txt" markdown="1">
 
-  ### Paul Blanchon Ph.D. M.Sc. B.Sc.
+  ### Paul Blanchon
+
+  <p class="degrees">Ph.D. M.Sc. B.Sc.</p>
 
   Inst. Ciencias del Mar y Limnol., UNAM
 
@@ -27,16 +31,22 @@ body_es: |
   Contacto: <blanchons@gmail.com>
 
   [Google Scholar](https://scholar.google.com.mx/citations?user=XZZo_UEAAAAJ&hl=en)
+
+  </div>
   </div>
 
   </section>
 
   <section class="sec" markdown="1">
 
-  <div class="item" markdown="1">
-  <figure class="media" markdown="0"><img src="/assets/img/3120aa9fa0.jpg" alt="" loading="lazy"><img src="/assets/img/f9ca3af4c5.jpg" alt="" loading="lazy"></figure>
+  <div class="item two" markdown="1">
+  <figure class="media left" markdown="0"><img src="/assets/img/3120aa9fa0.jpg" alt="" loading="lazy"></figure>
+  <figure class="media right" markdown="0"><img src="/assets/img/f9ca3af4c5.jpg" alt="" loading="lazy"></figure>
+  <div class="txt" markdown="1">
 
-  ### [Juan Pablo Bernal](http://www.geociencias.unam.mx/geociencias/areas/geoquimica/bernal.html) Ph.D. M.Sc. Lic.
+  ### [Juan Pablo Bernal](http://www.geociencias.unam.mx/geociencias/areas/geoquimica/bernal.html)
+
+  <p class="degrees">Ph.D. M.Sc. Lic.</p>
 
   Centro de Geociencias, UNAM
 
@@ -49,16 +59,22 @@ body_es: |
   Contacto: [jpbernal@unam.mx](mailto:jpbernal@unam.mx)
 
   [Google Scholar](https://scholar.google.com.mx/citations?hl=en&user=x_UI57EAAAAJ&view_op=list_works)
+
+  </div>
   </div>
 
   </section>
 
   <section class="sec" markdown="1">
 
-  <div class="item" markdown="1">
-  <figure class="media" markdown="0"><img src="/assets/img/bfac57e49f.jpg" alt="" loading="lazy"><img src="/assets/img/5425a7aa4a.jpg" alt="" loading="lazy"></figure>
+  <div class="item two" markdown="1">
+  <figure class="media left" markdown="0"><img src="/assets/img/bfac57e49f.jpg" alt="" loading="lazy"></figure>
+  <figure class="media right" markdown="0"><img src="/assets/img/5425a7aa4a.jpg" alt="" loading="lazy"></figure>
+  <div class="txt" markdown="1">
 
-  ### [Joaquín Rodrigo Garza Perez](http://analisisespacial.pcyt.unam.mx/index.php/dr-joaquin-rodrigo-garza-perez/) Ph.D. M.Sc. Lic.
+  ### [Joaquín Rodrigo Garza Perez](http://analisisespacial.pcyt.unam.mx/index.php/dr-joaquin-rodrigo-garza-perez/)
+
+  <p class="degrees">Ph.D. M.Sc. Lic.</p>
 
   UMDI-Sisal, F. Ciencias, UNAM
 
@@ -71,16 +87,22 @@ body_es: |
   Contacto: [rgarza@ciencias.unam.mx](mailto:rgarza@ciencias.unam.mx)
 
   [Google Scholar](https://scholar.google.com.mx/citations?hl=es&user=HM_hY1oAAAAJ&view_op=list_works&gmla=AJsN-F5IKcQq3bmfY4Pz9HrIOy7JAd4wKkc6P2JkWwih7WWSMW_onuGFQNCLs0v5RLapDLG8rVyDB7-pehtZlGSdvUFbMw6-NsqV6yvFY7s5dx_dAFqLfPI)
+
+  </div>
   </div>
 
   </section>
 
   <section class="sec" markdown="1">
 
-  <div class="item" markdown="1">
-  <figure class="media" markdown="0"><img src="/assets/img/784270e6ed.jpg" alt="" loading="lazy"><img src="/assets/img/553de8d85c.jpg" alt="" loading="lazy"></figure>
+  <div class="item two" markdown="1">
+  <figure class="media left" markdown="0"><img src="/assets/img/784270e6ed.jpg" alt="" loading="lazy"></figure>
+  <figure class="media right" markdown="0"><img src="/assets/img/553de8d85c.jpg" alt="" loading="lazy"></figure>
+  <div class="txt" markdown="1">
 
-  ### Adán Guillermo Jordán-Garza Ph.D. M.Sc. Lic.
+  ### Adán Guillermo Jordán-Garza
+
+  <p class="degrees">Ph.D. M.Sc. Lic.</p>
 
   Universidad Veracruzana
 
@@ -91,22 +113,30 @@ body_es: |
   Contacto: <jorga1@yahoo.com>
 
   [Google Scholar](http://scholar.google.com.mx/citations?user=WgKQfIIAAAAJ&hl=en&oi=ao)
+
+  </div>
   </div>
 
   </section>
 
   <section class="sec" markdown="1">
 
-  <div class="item" markdown="1">
-  <figure class="media" markdown="0"><img src="/assets/img/47838e257d.jpg" alt="" loading="lazy"><img src="/assets/img/1f1c496fde.jpg" alt="" loading="lazy"></figure>
+  <div class="item two" markdown="1">
+  <figure class="media left" markdown="0"><img src="/assets/img/47838e257d.jpg" alt="" loading="lazy"></figure>
+  <figure class="media right" markdown="0"><img src="/assets/img/1f1c496fde.jpg" alt="" loading="lazy"></figure>
+  <div class="txt" markdown="1">
 
-  ### Alexis Medina Ph.D. M.Sc. Lic.
+  ### Alexis Medina
+
+  <p class="degrees">Ph.D. M.Sc. Lic.</p>
 
   Inst. Ciencias del Mar y Limnol., UNAM
 
   Alexis se formó como biólogo y obtuvo sus grados en la Universidad Estatal de Moscú, Rusia (Licenciatura en Biología y Maestría en Biofísica). Tras una larga etapa trabajando en ciencias ambientales y marinas en Cuba, ingresó a la maestría en Ciencias del Mar de la Universidad Nacional Autónoma de México (UNAM), donde estudió los patrones de crecimiento (esclerocronología) de corales escleractinios del Caribe. Para su doctorado se pasó al lado geológico, para estudiar cómo los arrecifes del Caribe acrecen y se desarrollan en el tiempo. ¿Por qué? Porque quiere ver por sí mismo cómo crecen los arrecifes y no solo aceptar lo que le dicen los ecólogos.
 
   Contacto: <alexismedina67@gmail.com>
+
+  </div>
   </div>
 
   </section>
@@ -119,16 +149,22 @@ body_es: |
 
   <section class="sec" markdown="1">
 
-  <div class="item" markdown="1">
-  <figure class="media" markdown="0"><img src="/assets/img/38653c0a92.jpg" alt="" loading="lazy"><img src="/assets/img/5fa45f53ea.jpg" alt="" loading="lazy"></figure>
+  <div class="item two" markdown="1">
+  <figure class="media left" markdown="0"><img src="/assets/img/38653c0a92.jpg" alt="" loading="lazy"></figure>
+  <figure class="media right" markdown="0"><img src="/assets/img/5fa45f53ea.jpg" alt="" loading="lazy"></figure>
+  <div class="txt" markdown="1">
 
-  ### Eduardo Islas M.Sc., Lic.
+  ### Eduardo Islas
+
+  <p class="degrees">M.Sc., Lic.</p>
 
   Inst. Ciencias del Mar y Limnol., UNAM .
 
   Eduardo (o Lalo) estudió Ingeniería Geológica en la Facultad de Ingeniería de la UNAM (generación 2014). Para su tesis investigó la forma y geometría de los depósitos de arrecife posterior en un arrecife bordeante del Caribe mediante perfiles de resistividad eléctrica. Para su maestría investigó la estructura del arrecife de Mahahual para compararla con la de Punta Maroma. Él piensa que estos dos arrecifes serán estructuras fundamentalmente distintas debido a su diferente exposición a los huracanes. ¡Veremos si tiene razón!
 
   Contacto: <egidsm@gmail.com>
+
+  </div>
   </div>
 
   </section>
@@ -151,10 +187,14 @@ body_es: |
 
 <section class="sec" markdown="1">
 
-<div class="item" markdown="1">
-<figure class="media" markdown="0"><img src="/assets/img/7c36d62015.jpg" alt="" loading="lazy"><img src="/assets/img/6668c3a644.jpg" alt="" loading="lazy"></figure>
+<div class="item two" markdown="1">
+<figure class="media left" markdown="0"><img src="/assets/img/7c36d62015.jpg" alt="" loading="lazy"></figure>
+<figure class="media right" markdown="0"><img src="/assets/img/6668c3a644.jpg" alt="" loading="lazy"></figure>
+<div class="txt" markdown="1">
 
-### Paul Blanchon Ph.D. M.Sc. B.Sc.
+### Paul Blanchon
+
+<p class="degrees">Ph.D. M.Sc. B.Sc.</p>
 
 Inst. Ciencias del Mar y Limnol., UNAM
 
@@ -165,16 +205,22 @@ He's been working on these and other reefs for the last 20 years and has publish
 Contact: <blanchons@gmail.com>
 
 [Google Scholar](https://scholar.google.com.mx/citations?user=XZZo_UEAAAAJ&hl=en)
+
+</div>
 </div>
 
 </section>
 
 <section class="sec" markdown="1">
 
-<div class="item" markdown="1">
-<figure class="media" markdown="0"><img src="/assets/img/3120aa9fa0.jpg" alt="" loading="lazy"><img src="/assets/img/f9ca3af4c5.jpg" alt="" loading="lazy"></figure>
+<div class="item two" markdown="1">
+<figure class="media left" markdown="0"><img src="/assets/img/3120aa9fa0.jpg" alt="" loading="lazy"></figure>
+<figure class="media right" markdown="0"><img src="/assets/img/f9ca3af4c5.jpg" alt="" loading="lazy"></figure>
+<div class="txt" markdown="1">
 
-### [Juan Pablo Bernal](http://www.geociencias.unam.mx/geociencias/areas/geoquimica/bernal.html) Ph.D. M.Sc. Lic.
+### [Juan Pablo Bernal](http://www.geociencias.unam.mx/geociencias/areas/geoquimica/bernal.html)
+
+<p class="degrees">Ph.D. M.Sc. Lic.</p>
 
 Centro de Geociencias, UNAM
 
@@ -187,16 +233,22 @@ His main tool for these reconstructions is inductively-coupled plasma mass spect
 Contact: [jpbernal@unam.mx](mailto:jpbernal@unam.mx)
 
 [Google Scholar](https://scholar.google.com.mx/citations?hl=en&user=x_UI57EAAAAJ&view_op=list_works)
+
+</div>
 </div>
 
 </section>
 
 <section class="sec" markdown="1">
 
-<div class="item" markdown="1">
-<figure class="media" markdown="0"><img src="/assets/img/bfac57e49f.jpg" alt="" loading="lazy"><img src="/assets/img/5425a7aa4a.jpg" alt="" loading="lazy"></figure>
+<div class="item two" markdown="1">
+<figure class="media left" markdown="0"><img src="/assets/img/bfac57e49f.jpg" alt="" loading="lazy"></figure>
+<figure class="media right" markdown="0"><img src="/assets/img/5425a7aa4a.jpg" alt="" loading="lazy"></figure>
+<div class="txt" markdown="1">
 
-### [Joaquín Rodrigo Garza Perez](http://analisisespacial.pcyt.unam.mx/index.php/dr-joaquin-rodrigo-garza-perez/) Ph.D. M.Sc. Lic.
+### [Joaquín Rodrigo Garza Perez](http://analisisespacial.pcyt.unam.mx/index.php/dr-joaquin-rodrigo-garza-perez/)
+
+<p class="degrees">Ph.D. M.Sc. Lic.</p>
 
 UMDI-Sisal, F. Ciencias, UNAM
 
@@ -209,16 +261,22 @@ His main field technique is high-definition underwater video, and current intere
 Contact: [rgarza@ciencias.unam.mx](mailto:rgarza@ciencias.unam.mx)
 
 [Google Scholar](https://scholar.google.com.mx/citations?hl=es&user=HM_hY1oAAAAJ&view_op=list_works&gmla=AJsN-F5IKcQq3bmfY4Pz9HrIOy7JAd4wKkc6P2JkWwih7WWSMW_onuGFQNCLs0v5RLapDLG8rVyDB7-pehtZlGSdvUFbMw6-NsqV6yvFY7s5dx_dAFqLfPI)
+
+</div>
 </div>
 
 </section>
 
 <section class="sec" markdown="1">
 
-<div class="item" markdown="1">
-<figure class="media" markdown="0"><img src="/assets/img/784270e6ed.jpg" alt="" loading="lazy"><img src="/assets/img/553de8d85c.jpg" alt="" loading="lazy"></figure>
+<div class="item two" markdown="1">
+<figure class="media left" markdown="0"><img src="/assets/img/784270e6ed.jpg" alt="" loading="lazy"></figure>
+<figure class="media right" markdown="0"><img src="/assets/img/553de8d85c.jpg" alt="" loading="lazy"></figure>
+<div class="txt" markdown="1">
 
-### Adán Guillermo Jordán-Garza Ph.D. M.Sc. Lic.
+### Adán Guillermo Jordán-Garza
+
+<p class="degrees">Ph.D. M.Sc. Lic.</p>
 
 Universidad Veracruzana
 
@@ -229,22 +287,30 @@ He specializes in the application of statistical analysis to coral communities t
 Contact: <jorga1@yahoo.com>
 
 [Google Scholar](http://scholar.google.com.mx/citations?user=WgKQfIIAAAAJ&hl=en&oi=ao)
+
+</div>
 </div>
 
 </section>
 
 <section class="sec" markdown="1">
 
-<div class="item" markdown="1">
-<figure class="media" markdown="0"><img src="/assets/img/47838e257d.jpg" alt="" loading="lazy"><img src="/assets/img/1f1c496fde.jpg" alt="" loading="lazy"></figure>
+<div class="item two" markdown="1">
+<figure class="media left" markdown="0"><img src="/assets/img/47838e257d.jpg" alt="" loading="lazy"></figure>
+<figure class="media right" markdown="0"><img src="/assets/img/1f1c496fde.jpg" alt="" loading="lazy"></figure>
+<div class="txt" markdown="1">
 
-### Alexis Medina Ph.D. M.Sc. Lic.
+### Alexis Medina
+
+<p class="degrees">Ph.D. M.Sc. Lic.</p>
 
 Inst. Ciencias del Mar y Limnol., UNAM
 
 Alexis trained as a biologist, and holds degrees from Moscow State University, Russia (B.Sc. Biology and M.Sc. Biophysics). After a long break working in environmental and marine sciences in Cuba, he entered a masters program in Marine Science at the National University of Mexico (UNAM) were he studied the growth patterns (Sclerochronology) of scleractinian corals from the Caribbean. For his doctorate, he switched over to the geological side to study how Caribbean reefs accrete and develop through time. Why? Because he wants to see for himself how reefs grow and not just accept what Ecologists tell him.
 
 Contact: <alexismedina67@gmail.com>
+
+</div>
 </div>
 
 </section>
@@ -257,16 +323,22 @@ Contact: <alexismedina67@gmail.com>
 
 <section class="sec" markdown="1">
 
-<div class="item" markdown="1">
-<figure class="media" markdown="0"><img src="/assets/img/38653c0a92.jpg" alt="" loading="lazy"><img src="/assets/img/5fa45f53ea.jpg" alt="" loading="lazy"></figure>
+<div class="item two" markdown="1">
+<figure class="media left" markdown="0"><img src="/assets/img/38653c0a92.jpg" alt="" loading="lazy"></figure>
+<figure class="media right" markdown="0"><img src="/assets/img/5fa45f53ea.jpg" alt="" loading="lazy"></figure>
+<div class="txt" markdown="1">
 
-### Eduardo Islas M.Sc., Lic.
+### Eduardo Islas
+
+<p class="degrees">M.Sc., Lic.</p>
 
 Inst. Ciencias del Mar y Limnol., UNAM .
 
 Eduardo, (or Lalo), studied Geological Engineering as an undergrad at UNAM's Faculty of Engineering (class of 2014). For his thesis, he investigated the form and geometry of back-reef deposits on a Caribbean fringing reef using Electric Resistivity Profiling. For his Masters he investigated reef structure at Mahuhual to see how it compares to that at Punta Maroma. He thinks these two reefs will be fundamentally different structures due to differences in their exposure to hurricanes. Let's see if he's right!
 
 Contact: <egidsm@gmail.com>
+
+</div>
 </div>
 
 </section>
