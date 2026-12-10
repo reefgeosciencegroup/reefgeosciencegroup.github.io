@@ -153,7 +153,7 @@ body_es: |
 
   <section class="sec" markdown="1">
 
-  <div class="docs"><a class="doc" href="https://docs.google.com/document/d/1u7RL5pY5Ak3n5Day8WJAVOeoUqB6f6JQ5bcTogYZk58/view" target="_blank" rel="noopener"><img src="https://drive.google.com/thumbnail?id=1u7RL5pY5Ak3n5Day8WJAVOeoUqB6f6JQ5bcTogYZk58&sz=w400" alt="" loading="lazy" onerror="this.style.display='none'"><span></span></a><a class="doc" href="https://docs.google.com/document/d/1GV19IO1XvyF1VYcXjNwc0V2EvPCQ-2AZ7AOJ_vPYzVE/view" target="_blank" rel="noopener"><img src="https://drive.google.com/thumbnail?id=1GV19IO1XvyF1VYcXjNwc0V2EvPCQ-2AZ7AOJ_vPYzVE&sz=w400" alt="" loading="lazy" onerror="this.style.display='none'"><span></span></a></div>
+  <div class="docs" markdown="0"><a class="doc" href="https://docs.google.com/document/d/1u7RL5pY5Ak3n5Day8WJAVOeoUqB6f6JQ5bcTogYZk58/view" target="_blank" rel="noopener"><img src="https://drive.google.com/thumbnail?id=1u7RL5pY5Ak3n5Day8WJAVOeoUqB6f6JQ5bcTogYZk58&sz=w400" alt="" loading="lazy" onerror="this.style.display='none'"><span></span></a><a class="doc" href="https://docs.google.com/document/d/1GV19IO1XvyF1VYcXjNwc0V2EvPCQ-2AZ7AOJ_vPYzVE/view" target="_blank" rel="noopener"><img src="https://drive.google.com/thumbnail?id=1GV19IO1XvyF1VYcXjNwc0V2EvPCQ-2AZ7AOJ_vPYzVE&sz=w400" alt="" loading="lazy" onerror="this.style.display='none'"><span></span></a></div>
 
   </section>
 ---
@@ -305,6 +305,6 @@ CV in Español
 
 <section class="sec" markdown="1">
 
-<div class="docs"><a class="doc" href="https://docs.google.com/document/d/1u7RL5pY5Ak3n5Day8WJAVOeoUqB6f6JQ5bcTogYZk58/view" target="_blank" rel="noopener"><img src="https://drive.google.com/thumbnail?id=1u7RL5pY5Ak3n5Day8WJAVOeoUqB6f6JQ5bcTogYZk58&sz=w400" alt="" loading="lazy" onerror="this.style.display='none'"><span></span></a><a class="doc" href="https://docs.google.com/document/d/1GV19IO1XvyF1VYcXjNwc0V2EvPCQ-2AZ7AOJ_vPYzVE/view" target="_blank" rel="noopener"><img src="https://drive.google.com/thumbnail?id=1GV19IO1XvyF1VYcXjNwc0V2EvPCQ-2AZ7AOJ_vPYzVE&sz=w400" alt="" loading="lazy" onerror="this.style.display='none'"><span></span></a></div>
+<div class="docs" markdown="0"><a class="doc" href="https://docs.google.com/document/d/1u7RL5pY5Ak3n5Day8WJAVOeoUqB6f6JQ5bcTogYZk58/view" target="_blank" rel="noopener"><img src="https://drive.google.com/thumbnail?id=1u7RL5pY5Ak3n5Day8WJAVOeoUqB6f6JQ5bcTogYZk58&sz=w400" alt="" loading="lazy" onerror="this.style.display='none'"><span></span></a><a class="doc" href="https://docs.google.com/document/d/1GV19IO1XvyF1VYcXjNwc0V2EvPCQ-2AZ7AOJ_vPYzVE/view" target="_blank" rel="noopener"><img src="https://drive.google.com/thumbnail?id=1GV19IO1XvyF1VYcXjNwc0V2EvPCQ-2AZ7AOJ_vPYzVE&sz=w400" alt="" loading="lazy" onerror="this.style.display='none'"><span></span></a></div>
 
 </section>
