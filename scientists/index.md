@@ -136,6 +136,8 @@ body_es: |
 
   Contacto: <alexismedina67@gmail.com>
 
+  [Google Scholar](https://scholar.google.com.mx/citations?user=_rZdjR0AAAAJ&hl=es&oi=ao)
+
   </div>
   </div>
 
@@ -309,6 +311,8 @@ Inst. Ciencias del Mar y Limnol., UNAM
 Alexis trained as a biologist, and holds degrees from Moscow State University, Russia (B.Sc. Biology and M.Sc. Biophysics). After a long break working in environmental and marine sciences in Cuba, he entered a masters program in Marine Science at the National University of Mexico (UNAM) were he studied the growth patterns (Sclerochronology) of scleractinian corals from the Caribbean. For his doctorate, he switched over to the geological side to study how Caribbean reefs accrete and develop through time. Why? Because he wants to see for himself how reefs grow and not just accept what Ecologists tell him.
 
 Contact: <alexismedina67@gmail.com>
+
+[Google Scholar](https://scholar.google.com.mx/citations?user=_rZdjR0AAAAJ&hl=es&oi=ao)
 
 </div>
 </div>
