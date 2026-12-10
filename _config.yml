@@ -1,0 +1,22 @@
+title: Reef Geoscience Group
+description: >-
+  Reef Geoscience Group (RGG) — geology and geomorphology of coral reefs. ICML-UNAM.
+url: https://reefgeosciencegroup.github.io
+baseurl: ""
+markdown: kramdown
+kramdown:
+  input: GFM
+  parse_block_html: true
+  hard_wrap: false
+permalink: pretty
+exclude:
+  - README.md
+  - .pages.yml
+  - geoportal/logs
+defaults:
+  - scope: { path: "" }
+    values: { layout: page }
+  - scope: { path: "", type: posts }
+    values: { layout: page, permalink: "/blog/:title/", hero: /assets/img/cdb1863cdd.jpg }
+  - scope: { path: "geoportal" }
+    values: { layout: null }

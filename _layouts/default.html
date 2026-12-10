@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es" data-lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+/* Idioma: ?lang= → elección guardada (compartida con el geoportal) → español por defecto */
+(function(){var l="es";try{var q=new URLSearchParams(location.search).get("lang");var s=localStorage.getItem("gp_lang");
+if(q==="es"||q==="en"){l=q;localStorage.setItem("gp_lang",q);}else if(s==="es"||s==="en"){l=s;}}catch(e){}
+document.documentElement.lang=l;document.documentElement.setAttribute("data-lang",l);})();
+</script>
+<title>{% if page.url != "/" %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ site.description | strip }}">
+<link rel="icon" href="/geoportal/img/rgg_icon.png">
+<link rel="stylesheet" href="/assets/css/site.css">
+<script src="/assets/js/site.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <div class="bar">
+    <a class="logo" href="/"><img src="/assets/img/ff91d8a0e4.png" alt="Reef Geoscience Group"></a>
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+    <nav class="menu">
+      <ul>
+      {% for item in site.data.nav %}
+        {% assign active = false %}{% if page.url == item.url %}{% assign active = true %}{% endif %}
+        {% for c in item.children %}{% if page.url == c.url %}{% assign active = true %}{% endif %}{% endfor %}
+        <li class="{% if item.children %}has-sub{% endif %}{% if active %} on{% endif %}">
+          <a href="{{ item.url }}"><span data-l="es">{{ item.es }}</span><span data-l="en">{{ item.en }}</span></a>
+          {% if item.children %}<ul class="sub">{% for c in item.children %}
+            <li><a href="{{ c.url }}"><span data-l="es">{{ c.es }}</span><span data-l="en">{{ c.en }}</span></a></li>{% endfor %}
+          </ul>{% endif %}
+        </li>
+      {% endfor %}
+      </ul>
+    </nav>
+    <div class="langsw" role="group" aria-label="Idioma / Language">
+      <button type="button" data-v="es" title="Español"><img src="/assets/flags/mx.svg" alt="" width="22" height="13">ES</button>
+      <button type="button" data-v="en" title="English"><img src="/assets/flags/gb.svg" alt="" width="22" height="13">EN</button>
+    </div>
+  </div>
+</header>
+{{ content }}
+<footer class="foot">
+  <img src="/assets/img/ff91d8a0e4.png" alt="" class="flogo">
+  <p>Reef Geoscience Group · <span data-l="es">Instituto de Ciencias del Mar y Limnología, UNAM</span><span data-l="en">Institute of Marine Sciences and Limnology, UNAM</span></p>
+  <p class="small"><span data-l="es">Ciencia abierta: artículos y datos de acceso libre.</span><span data-l="en">Open science: open-access papers and data.</span> · <a href="/geoportal/">Geoportal</a></p>
+</footer>
+</body>
+</html>

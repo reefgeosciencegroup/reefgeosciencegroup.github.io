@@ -1,0 +1,18 @@
+---
+layout: default
+---
+<section class="hero" style="background-image:url('{{ page.hero | default: '/assets/img/15ad6b18d4.jpg' }}')">
+  <div class="shade"></div>
+  <h1><span data-l="es">{{ page.title_es | default: page.title }}</span><span data-l="en">{{ page.title }}</span></h1>
+</section>
+<main class="content">
+  <div data-l="en">
+{{ content }}
+  </div>
+  <div data-l="es">
+{% if page.body_es and page.body_es != "" %}{{ page.body_es | markdownify }}{% else %}<p class="note">(Contenido disponible solo en inglés.)</p>
+{{ content }}{% endif %}
+  </div>
+  {% if page.show_sites %}{% include sites.html %}{% endif %}
+  {% if page.show_posts %}{% include posts.html %}{% endif %}
+</main>

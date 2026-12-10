@@ -1,0 +1,22 @@
+# Menú principal. "es"/"en" = texto en cada idioma; "children" = submenú.
+- { en: Home, es: Inicio, url: / }
+- en: Scientists
+  es: Integrantes
+  url: /scientists/
+  children:
+    - { en: "Paul's Research", es: Investigación de Paul, url: /scientists/blanchon-research/ }
+- en: Projects
+  es: Proyectos
+  url: /projects/
+  children:
+    - { en: Breakwater Reef Types, es: Tipos de arrecifes rompeolas, url: /projects/breakwater-reef-types/ }
+- { en: Students, es: Estudiantes, url: /students/ }
+- { en: Papers, es: Artículos, url: /papers/ }
+- en: Data
+  es: Datos
+  url: /data/
+  children:
+    - { en: Geoportal, es: Geoportal, url: /geoportal/ }
+- { en: Classes, es: Clases, url: /classes/ }
+- { en: Outreach, es: Divulgación, url: /outreach/ }
+- { en: Blog, es: Blog, url: /blog/ }

@@ -1,0 +1,434 @@
+# Configuración de Pages CMS (https://pagescms.org) — editor por formularios del sitio RGG.
+# Cada "Save" en el CMS hace un commit en este repositorio y GitHub Pages publica en ~1 min.
+# Los textos de cada página tienen dos campos: español (body_es) e inglés (body).
+media:
+  input: assets/img
+  output: /assets/img
+  extensions:
+  - jpg
+  - jpeg
+  - png
+  - webp
+  - gif
+  - pdf
+content:
+- name: home
+  label: Inicio / Home
+  type: file
+  path: index.md
+  fields:
+  - name: title
+    label: Título (EN)
+    type: string
+  - name: title_es
+    label: Título (ES)
+    type: string
+  - name: hero
+    label: Foto de portada
+    type: image
+  - name: body_es
+    label: Contenido en español (Markdown)
+    type: code
+    options:
+      format: markdown
+  - name: body
+    label: Content in English (Markdown)
+    type: code
+    options:
+      format: markdown
+  - name: layout
+    type: string
+    hidden: true
+    default: page
+  - name: permalink
+    type: string
+    hidden: true
+- name: scientists
+  label: Integrantes / Scientists
+  type: file
+  path: scientists/index.md
+  fields:
+  - name: title
+    label: Título (EN)
+    type: string
+  - name: title_es
+    label: Título (ES)
+    type: string
+  - name: hero
+    label: Foto de portada
+    type: image
+  - name: body_es
+    label: Contenido en español (Markdown)
+    type: code
+    options:
+      format: markdown
+  - name: body
+    label: Content in English (Markdown)
+    type: code
+    options:
+      format: markdown
+  - name: layout
+    type: string
+    hidden: true
+    default: page
+  - name: permalink
+    type: string
+    hidden: true
+- name: blanchon
+  label: Investigación de Paul
+  type: file
+  path: scientists/blanchon-research.md
+  fields:
+  - name: title
+    label: Título (EN)
+    type: string
+  - name: title_es
+    label: Título (ES)
+    type: string
+  - name: hero
+    label: Foto de portada
+    type: image
+  - name: body_es
+    label: Contenido en español (Markdown)
+    type: code
+    options:
+      format: markdown
+  - name: body
+    label: Content in English (Markdown)
+    type: code
+    options:
+      format: markdown
+  - name: layout
+    type: string
+    hidden: true
+    default: page
+  - name: permalink
+    type: string
+    hidden: true
+- name: projects
+  label: Proyectos / Projects
+  type: file
+  path: projects/index.md
+  fields:
+  - name: title
+    label: Título (EN)
+    type: string
+  - name: title_es
+    label: Título (ES)
+    type: string
+  - name: hero
+    label: Foto de portada
+    type: image
+  - name: body_es
+    label: Contenido en español (Markdown)
+    type: code
+    options:
+      format: markdown
+  - name: body
+    label: Content in English (Markdown)
+    type: code
+    options:
+      format: markdown
+  - name: layout
+    type: string
+    hidden: true
+    default: page
+  - name: permalink
+    type: string
+    hidden: true
+- name: breakwater
+  label: Tipos de arrecifes rompeolas
+  type: file
+  path: projects/breakwater-reef-types.md
+  fields:
+  - name: title
+    label: Título (EN)
+    type: string
+  - name: title_es
+    label: Título (ES)
+    type: string
+  - name: hero
+    label: Foto de portada
+    type: image
+  - name: body_es
+    label: Contenido en español (Markdown)
+    type: code
+    options:
+      format: markdown
+  - name: body
+    label: Content in English (Markdown)
+    type: code
+    options:
+      format: markdown
+  - name: layout
+    type: string
+    hidden: true
+    default: page
+  - name: permalink
+    type: string
+    hidden: true
+- name: students
+  label: Estudiantes / Students
+  type: file
+  path: students.md
+  fields:
+  - name: title
+    label: Título (EN)
+    type: string
+  - name: title_es
+    label: Título (ES)
+    type: string
+  - name: hero
+    label: Foto de portada
+    type: image
+  - name: body_es
+    label: Contenido en español (Markdown)
+    type: code
+    options:
+      format: markdown
+  - name: body
+    label: Content in English (Markdown)
+    type: code
+    options:
+      format: markdown
+  - name: layout
+    type: string
+    hidden: true
+    default: page
+  - name: permalink
+    type: string
+    hidden: true
+- name: papers
+  label: Artículos / Papers
+  type: file
+  path: papers.md
+  fields:
+  - name: title
+    label: Título (EN)
+    type: string
+  - name: title_es
+    label: Título (ES)
+    type: string
+  - name: hero
+    label: Foto de portada
+    type: image
+  - name: body_es
+    label: Contenido en español (Markdown)
+    type: code
+    options:
+      format: markdown
+  - name: body
+    label: Content in English (Markdown)
+    type: code
+    options:
+      format: markdown
+  - name: layout
+    type: string
+    hidden: true
+    default: page
+  - name: permalink
+    type: string
+    hidden: true
+- name: data
+  label: Datos / Data (texto)
+  type: file
+  path: data/index.md
+  fields:
+  - name: title
+    label: Título (EN)
+    type: string
+  - name: title_es
+    label: Título (ES)
+    type: string
+  - name: hero
+    label: Foto de portada
+    type: image
+  - name: body_es
+    label: Contenido en español (Markdown)
+    type: code
+    options:
+      format: markdown
+  - name: body
+    label: Content in English (Markdown)
+    type: code
+    options:
+      format: markdown
+  - name: layout
+    type: string
+    hidden: true
+    default: page
+  - name: permalink
+    type: string
+    hidden: true
+  - name: show_sites
+    type: boolean
+    hidden: true
+    default: true
+- name: classes
+  label: Clases / Classes
+  type: file
+  path: classes.md
+  fields:
+  - name: title
+    label: Título (EN)
+    type: string
+  - name: title_es
+    label: Título (ES)
+    type: string
+  - name: hero
+    label: Foto de portada
+    type: image
+  - name: body_es
+    label: Contenido en español (Markdown)
+    type: code
+    options:
+      format: markdown
+  - name: body
+    label: Content in English (Markdown)
+    type: code
+    options:
+      format: markdown
+  - name: layout
+    type: string
+    hidden: true
+    default: page
+  - name: permalink
+    type: string
+    hidden: true
+- name: outreach
+  label: Divulgación / Outreach
+  type: file
+  path: outreach.md
+  fields:
+  - name: title
+    label: Título (EN)
+    type: string
+  - name: title_es
+    label: Título (ES)
+    type: string
+  - name: hero
+    label: Foto de portada
+    type: image
+  - name: body_es
+    label: Contenido en español (Markdown)
+    type: code
+    options:
+      format: markdown
+  - name: body
+    label: Content in English (Markdown)
+    type: code
+    options:
+      format: markdown
+  - name: layout
+    type: string
+    hidden: true
+    default: page
+  - name: permalink
+    type: string
+    hidden: true
+- name: sites
+  label: 'Datos: tarjetas de sitios'
+  type: file
+  path: _data/sites.yml
+  list: true
+  fields:
+  - name: name
+    label: Nombre (EN)
+    type: string
+  - name: name_es
+    label: Nombre (ES, opcional)
+    type: string
+  - name: image
+    label: Imagen
+    type: image
+  - name: link
+    label: Enlace (p. ej. /geoportal/xcaret.html)
+    type: string
+  - name: status
+    label: Estado
+    type: select
+    options:
+      values:
+      - published
+      - ongoing
+      - wip
+  - name: note_es
+    label: Nota (ES)
+    type: string
+  - name: note_en
+    label: Note (EN)
+    type: string
+- name: posts
+  label: Blog
+  type: collection
+  path: _posts
+  filename: '{year}-{month}-{day}-{primary}.md'
+  view:
+    fields:
+    - title
+    - date
+  fields:
+  - name: title
+    label: Título (EN)
+    type: string
+  - name: title_es
+    label: Título (ES)
+    type: string
+  - name: date
+    label: Fecha
+    type: date
+  - name: author
+    label: Autor
+    type: string
+  - name: summary
+    label: Resumen (EN)
+    type: text
+  - name: summary_es
+    label: Resumen (ES)
+    type: text
+  - name: hero
+    label: Foto de portada
+    type: image
+  - name: body_es
+    label: Contenido en español (Markdown)
+    type: code
+    options:
+      format: markdown
+  - name: body
+    label: Content in English (Markdown)
+    type: code
+    options:
+      format: markdown
+  - name: layout
+    type: string
+    hidden: true
+    default: page
+- name: nav
+  label: Menú del sitio
+  type: file
+  path: _data/nav.yml
+  list: true
+  fields:
+  - name: es
+    label: Texto (ES)
+    type: string
+  - name: en
+    label: Text (EN)
+    type: string
+  - name: url
+    label: Enlace
+    type: string
+  - name: children
+    label: Submenú
+    type: object
+    list: true
+    fields:
+    - name: es
+      label: Texto (ES)
+      type: string
+    - name: en
+      label: Text (EN)
+      type: string
+    - name: url
+      label: Enlace
+      type: string

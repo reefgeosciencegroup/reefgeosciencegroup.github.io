@@ -1,0 +1,12 @@
+<div class="cards">
+{% for s in site.data.sites %}
+  {% if s.link %}<a class="card" href="{{ s.link }}">{% else %}<div class="card off">{% endif %}
+    <img src="{{ s.image }}" alt="{{ s.name }}" loading="lazy">
+    <h3><span data-l="es">{{ s.name_es | default: s.name }}</span><span data-l="en">{{ s.name }}</span>
+      {% if s.status == "published" %}<span class="tag ok"><span data-l="es">publicado</span><span data-l="en">published</span></span>
+      {% elsif s.status == "ongoing" %}<span class="tag on"><span data-l="es">en curso</span><span data-l="en">ongoing</span></span>
+      {% else %}<span class="tag wip"><span data-l="es">en proceso</span><span data-l="en">in progress</span></span>{% endif %}</h3>
+    {% if s.note_es or s.note_en %}<p><span data-l="es">{{ s.note_es }}</span><span data-l="en">{{ s.note_en }}</span></p>{% endif %}
+  {% if s.link %}</a>{% else %}</div>{% endif %}
+{% endfor %}
+</div>

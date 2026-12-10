@@ -1,0 +1,7 @@
+<ul class="posts">
+{% for p in site.posts %}
+  <li><a href="{{ p.url }}"><span data-l="es">{{ p.title_es | default: p.title }}</span><span data-l="en">{{ p.title }}</span></a>
+  <small>{{ p.date | date: "%Y-%m-%d" }}{% if p.author %} · {{ p.author }}{% endif %}</small>
+  {% if p.summary %}<p><span data-l="es">{{ p.summary_es | default: p.summary }}</span><span data-l="en">{{ p.summary }}</span></p>{% endif %}</li>
+{% endfor %}
+</ul>

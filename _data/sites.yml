@@ -1,0 +1,30 @@
+# Tarjetas de la página Datos. status: published | ongoing | wip. Con "link" la tarjeta abre esa página.
+- name: Grand Cayman
+  image: /assets/img/2cc7574360.jpg
+  status: wip
+- name: Punta Maroma
+  image: /assets/img/4317b8a5ff.jpg
+  link: /geoportal/punta-maroma.html
+  status: published
+  note_es: 91 edades U-Th · 12 logs de perforación
+  note_en: 91 U-Th ages · 12 core logs
+- name: Campeche Bank
+  name_es: Banco de Campeche
+  image: /assets/img/12f65beec0.jpg
+  status: wip
+- name: Mahahual
+  image: /assets/img/63d2390eda.jpg
+  link: /geoportal/mahahual.html
+  status: ongoing
+  note_es: Núcleos y muestras superficiales (2021–2026)
+  note_en: Cores and surface samples (2021–2026)
+- name: Tahiti
+  name_es: Tahití
+  image: /assets/img/0d1946a40c.jpg
+  status: wip
+- name: Xcaret
+  image: /assets/img/9f83bc7d66.jpg
+  link: /geoportal/xcaret.html
+  status: published
+  note_es: Arrecife fósil emergido · secciones XC1–XC8
+  note_en: Emergent fossil reef · sections XC1–XC8
