@@ -14,7 +14,7 @@ body_es: |
   <section class="sec" markdown="1">
 
   <div class="item" markdown="1">
-  <figure class="media"><img src="/assets/img/7c36d62015.jpg" alt="" loading="lazy"><img src="/assets/img/6668c3a644.jpg" alt="" loading="lazy"></figure>
+  <figure class="media" markdown="0"><img src="/assets/img/7c36d62015.jpg" alt="" loading="lazy"><img src="/assets/img/6668c3a644.jpg" alt="" loading="lazy"></figure>
 
   ### Paul Blanchon Ph.D. M.Sc. B.Sc.
 
@@ -34,7 +34,7 @@ body_es: |
   <section class="sec" markdown="1">
 
   <div class="item" markdown="1">
-  <figure class="media"><img src="/assets/img/3120aa9fa0.jpg" alt="" loading="lazy"><img src="/assets/img/f9ca3af4c5.jpg" alt="" loading="lazy"></figure>
+  <figure class="media" markdown="0"><img src="/assets/img/3120aa9fa0.jpg" alt="" loading="lazy"><img src="/assets/img/f9ca3af4c5.jpg" alt="" loading="lazy"></figure>
 
   ### [Juan Pablo Bernal](http://www.geociencias.unam.mx/geociencias/areas/geoquimica/bernal.html) Ph.D. M.Sc. Lic.
 
@@ -56,7 +56,7 @@ body_es: |
   <section class="sec" markdown="1">
 
   <div class="item" markdown="1">
-  <figure class="media"><img src="/assets/img/bfac57e49f.jpg" alt="" loading="lazy"><img src="/assets/img/5425a7aa4a.jpg" alt="" loading="lazy"></figure>
+  <figure class="media" markdown="0"><img src="/assets/img/bfac57e49f.jpg" alt="" loading="lazy"><img src="/assets/img/5425a7aa4a.jpg" alt="" loading="lazy"></figure>
 
   ### [Joaquín Rodrigo Garza Perez](http://analisisespacial.pcyt.unam.mx/index.php/dr-joaquin-rodrigo-garza-perez/) Ph.D. M.Sc. Lic.
 
@@ -78,7 +78,7 @@ body_es: |
   <section class="sec" markdown="1">
 
   <div class="item" markdown="1">
-  <figure class="media"><img src="/assets/img/784270e6ed.jpg" alt="" loading="lazy"><img src="/assets/img/553de8d85c.jpg" alt="" loading="lazy"></figure>
+  <figure class="media" markdown="0"><img src="/assets/img/784270e6ed.jpg" alt="" loading="lazy"><img src="/assets/img/553de8d85c.jpg" alt="" loading="lazy"></figure>
 
   ### Adán Guillermo Jordán-Garza Ph.D. M.Sc. Lic.
 
@@ -98,7 +98,7 @@ body_es: |
   <section class="sec" markdown="1">
 
   <div class="item" markdown="1">
-  <figure class="media"><img src="/assets/img/47838e257d.jpg" alt="" loading="lazy"><img src="/assets/img/1f1c496fde.jpg" alt="" loading="lazy"></figure>
+  <figure class="media" markdown="0"><img src="/assets/img/47838e257d.jpg" alt="" loading="lazy"><img src="/assets/img/1f1c496fde.jpg" alt="" loading="lazy"></figure>
 
   ### Alexis Medina Ph.D. M.Sc. Lic.
 
@@ -120,7 +120,7 @@ body_es: |
   <section class="sec" markdown="1">
 
   <div class="item" markdown="1">
-  <figure class="media"><img src="/assets/img/38653c0a92.jpg" alt="" loading="lazy"><img src="/assets/img/5fa45f53ea.jpg" alt="" loading="lazy"></figure>
+  <figure class="media" markdown="0"><img src="/assets/img/38653c0a92.jpg" alt="" loading="lazy"><img src="/assets/img/5fa45f53ea.jpg" alt="" loading="lazy"></figure>
 
   ### Eduardo Islas M.Sc., Lic.
 
@@ -152,7 +152,7 @@ body_es: |
 <section class="sec" markdown="1">
 
 <div class="item" markdown="1">
-<figure class="media"><img src="/assets/img/7c36d62015.jpg" alt="" loading="lazy"><img src="/assets/img/6668c3a644.jpg" alt="" loading="lazy"></figure>
+<figure class="media" markdown="0"><img src="/assets/img/7c36d62015.jpg" alt="" loading="lazy"><img src="/assets/img/6668c3a644.jpg" alt="" loading="lazy"></figure>
 
 ### Paul Blanchon Ph.D. M.Sc. B.Sc.
 
@@ -172,7 +172,7 @@ Contact: <blanchons@gmail.com>
 <section class="sec" markdown="1">
 
 <div class="item" markdown="1">
-<figure class="media"><img src="/assets/img/3120aa9fa0.jpg" alt="" loading="lazy"><img src="/assets/img/f9ca3af4c5.jpg" alt="" loading="lazy"></figure>
+<figure class="media" markdown="0"><img src="/assets/img/3120aa9fa0.jpg" alt="" loading="lazy"><img src="/assets/img/f9ca3af4c5.jpg" alt="" loading="lazy"></figure>
 
 ### [Juan Pablo Bernal](http://www.geociencias.unam.mx/geociencias/areas/geoquimica/bernal.html) Ph.D. M.Sc. Lic.
 
@@ -194,7 +194,7 @@ Contact: [jpbernal@unam.mx](mailto:jpbernal@unam.mx)
 <section class="sec" markdown="1">
 
 <div class="item" markdown="1">
-<figure class="media"><img src="/assets/img/bfac57e49f.jpg" alt="" loading="lazy"><img src="/assets/img/5425a7aa4a.jpg" alt="" loading="lazy"></figure>
+<figure class="media" markdown="0"><img src="/assets/img/bfac57e49f.jpg" alt="" loading="lazy"><img src="/assets/img/5425a7aa4a.jpg" alt="" loading="lazy"></figure>
 
 ### [Joaquín Rodrigo Garza Perez](http://analisisespacial.pcyt.unam.mx/index.php/dr-joaquin-rodrigo-garza-perez/) Ph.D. M.Sc. Lic.
 
@@ -216,7 +216,7 @@ Contact: [rgarza@ciencias.unam.mx](mailto:rgarza@ciencias.unam.mx)
 <section class="sec" markdown="1">
 
 <div class="item" markdown="1">
-<figure class="media"><img src="/assets/img/784270e6ed.jpg" alt="" loading="lazy"><img src="/assets/img/553de8d85c.jpg" alt="" loading="lazy"></figure>
+<figure class="media" markdown="0"><img src="/assets/img/784270e6ed.jpg" alt="" loading="lazy"><img src="/assets/img/553de8d85c.jpg" alt="" loading="lazy"></figure>
 
 ### Adán Guillermo Jordán-Garza Ph.D. M.Sc. Lic.
 
@@ -236,7 +236,7 @@ Contact: <jorga1@yahoo.com>
 <section class="sec" markdown="1">
 
 <div class="item" markdown="1">
-<figure class="media"><img src="/assets/img/47838e257d.jpg" alt="" loading="lazy"><img src="/assets/img/1f1c496fde.jpg" alt="" loading="lazy"></figure>
+<figure class="media" markdown="0"><img src="/assets/img/47838e257d.jpg" alt="" loading="lazy"><img src="/assets/img/1f1c496fde.jpg" alt="" loading="lazy"></figure>
 
 ### Alexis Medina Ph.D. M.Sc. Lic.
 
@@ -258,7 +258,7 @@ Contact: <alexismedina67@gmail.com>
 <section class="sec" markdown="1">
 
 <div class="item" markdown="1">
-<figure class="media"><img src="/assets/img/38653c0a92.jpg" alt="" loading="lazy"><img src="/assets/img/5fa45f53ea.jpg" alt="" loading="lazy"></figure>
+<figure class="media" markdown="0"><img src="/assets/img/38653c0a92.jpg" alt="" loading="lazy"><img src="/assets/img/5fa45f53ea.jpg" alt="" loading="lazy"></figure>
 
 ### Eduardo Islas M.Sc., Lic.
 

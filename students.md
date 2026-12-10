@@ -8,7 +8,7 @@ body_es: |
   <section class="sec" markdown="1">
 
   <div class="item" markdown="1">
-  <figure class="media"><img src="/assets/img/ac822231eb.jpg" alt="" loading="lazy"></figure>
+  <figure class="media" markdown="0"><img src="/assets/img/ac822231eb.jpg" alt="" loading="lazy"></figure>
 
   ### 1. Estudiante de licenciatura y/o maestría
   </div>
@@ -28,7 +28,7 @@ body_es: |
   <section class="sec" markdown="1">
 
   <div class="item" markdown="1">
-  <figure class="media"><img src="/assets/img/332a44f903.jpg" alt="" loading="lazy"></figure>
+  <figure class="media" markdown="0"><img src="/assets/img/332a44f903.jpg" alt="" loading="lazy"></figure>
 
   ### 2. Estudiante de doctorado
   </div>
@@ -48,7 +48,7 @@ body_es: |
 <section class="sec" markdown="1">
 
 <div class="item" markdown="1">
-<figure class="media"><img src="/assets/img/ac822231eb.jpg" alt="" loading="lazy"></figure>
+<figure class="media" markdown="0"><img src="/assets/img/ac822231eb.jpg" alt="" loading="lazy"></figure>
 
 ### 1. Undergraduate and/or Masters Student
 </div>
@@ -68,7 +68,7 @@ Dated: Jan 2020
 <section class="sec" markdown="1">
 
 <div class="item" markdown="1">
-<figure class="media"><img src="/assets/img/332a44f903.jpg" alt="" loading="lazy"></figure>
+<figure class="media" markdown="0"><img src="/assets/img/332a44f903.jpg" alt="" loading="lazy"></figure>
 
 ### 2. Doctoral Student
 </div>

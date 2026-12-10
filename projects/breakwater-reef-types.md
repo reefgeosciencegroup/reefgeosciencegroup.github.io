@@ -18,7 +18,7 @@ body_es: |
   <section class="sec" markdown="1">
 
   <div class="item" markdown="1">
-  <figure class="media"><img src="/assets/img/ca3fad9c84.jpg" alt="" loading="lazy"></figure>
+  <figure class="media" markdown="0"><img src="/assets/img/ca3fad9c84.jpg" alt="" loading="lazy"></figure>
 
   ## Dispersión reticulada
 
@@ -30,7 +30,7 @@ body_es: |
   <section class="sec" markdown="1">
 
   <div class="item" markdown="1">
-  <figure class="media"><img src="/assets/img/be8a1f8cad.jpg" alt="" loading="lazy"></figure>
+  <figure class="media" markdown="0"><img src="/assets/img/be8a1f8cad.jpg" alt="" loading="lazy"></figure>
 
   ## Dispersión granular
 
@@ -42,7 +42,7 @@ body_es: |
   <section class="sec" markdown="1">
 
   <div class="item" markdown="1">
-  <figure class="media"><img src="/assets/img/d63ab5804e.jpg" alt="" loading="lazy"></figure>
+  <figure class="media" markdown="0"><img src="/assets/img/d63ab5804e.jpg" alt="" loading="lazy"></figure>
 
   ## Arrecife «de cresta»
 
@@ -54,7 +54,7 @@ body_es: |
   <section class="sec" markdown="1">
 
   <div class="item" markdown="1">
-  <figure class="media"><img src="/assets/img/d94bbd8b3c.jpg" alt="" loading="lazy"></figure>
+  <figure class="media" markdown="0"><img src="/assets/img/d94bbd8b3c.jpg" alt="" loading="lazy"></figure>
 
   ## Arrecife «de planicie»
 
@@ -66,7 +66,7 @@ body_es: |
   <section class="sec" markdown="1">
 
   <div class="item" markdown="1">
-  <figure class="media"><img src="/assets/img/272bd3b943.jpg" alt="" loading="lazy"></figure>
+  <figure class="media" markdown="0"><img src="/assets/img/272bd3b943.jpg" alt="" loading="lazy"></figure>
 
   ## Tractos de arrecife de barrera
 
@@ -78,7 +78,7 @@ body_es: |
   <section class="sec" markdown="1">
 
   <div class="item" markdown="1">
-  <figure class="media"><img src="/assets/img/0708f9e8e1.jpg" alt="" loading="lazy"></figure>
+  <figure class="media" markdown="0"><img src="/assets/img/0708f9e8e1.jpg" alt="" loading="lazy"></figure>
 
   ## Crestas algales en terrazas
 
@@ -100,7 +100,7 @@ Investigator Team: Alexis Medina, Eduardo Islas, Edlin Guerra, Dave Blakeway, Ro
 <section class="sec" markdown="1">
 
 <div class="item" markdown="1">
-<figure class="media"><img src="/assets/img/ca3fad9c84.jpg" alt="" loading="lazy"></figure>
+<figure class="media" markdown="0"><img src="/assets/img/ca3fad9c84.jpg" alt="" loading="lazy"></figure>
 
 ## Reticulate Dispersion
 
@@ -112,7 +112,7 @@ Alacranes is a National Park and Mexico's only Barrier Reef Tract. It is situate
 <section class="sec" markdown="1">
 
 <div class="item" markdown="1">
-<figure class="media"><img src="/assets/img/be8a1f8cad.jpg" alt="" loading="lazy"></figure>
+<figure class="media" markdown="0"><img src="/assets/img/be8a1f8cad.jpg" alt="" loading="lazy"></figure>
 
 ## Granular Dispersion
 
@@ -124,7 +124,7 @@ Other types of Dispersed reefs occur in less protected settings, such as these G
 <section class="sec" markdown="1">
 
 <div class="item" markdown="1">
-<figure class="media"><img src="/assets/img/d63ab5804e.jpg" alt="" loading="lazy"></figure>
+<figure class="media" markdown="0"><img src="/assets/img/d63ab5804e.jpg" alt="" loading="lazy"></figure>
 
 ## 'Reef Crest' Reef
 
@@ -136,7 +136,7 @@ This is a typical linear fringing reef at Punta Maroma with a wide reef-front an
 <section class="sec" markdown="1">
 
 <div class="item" markdown="1">
-<figure class="media"><img src="/assets/img/d94bbd8b3c.jpg" alt="" loading="lazy"></figure>
+<figure class="media" markdown="0"><img src="/assets/img/d94bbd8b3c.jpg" alt="" loading="lazy"></figure>
 
 ## 'Reef Flat' Reef
 
@@ -148,7 +148,7 @@ By contrast, the Fringing reef at Mahahual has an intertidal reef flat instead o
 <section class="sec" markdown="1">
 
 <div class="item" markdown="1">
-<figure class="media"><img src="/assets/img/272bd3b943.jpg" alt="" loading="lazy"></figure>
+<figure class="media" markdown="0"><img src="/assets/img/272bd3b943.jpg" alt="" loading="lazy"></figure>
 
 ## Barrier Reef Tracts
 
@@ -160,7 +160,7 @@ Barrier reefs are few and far between, but Belize is full of them. They typicall
 <section class="sec" markdown="1">
 
 <div class="item" markdown="1">
-<figure class="media"><img src="/assets/img/0708f9e8e1.jpg" alt="" loading="lazy"></figure>
+<figure class="media" markdown="0"><img src="/assets/img/0708f9e8e1.jpg" alt="" loading="lazy"></figure>
 
 ## Terraced Algal Ridges
 

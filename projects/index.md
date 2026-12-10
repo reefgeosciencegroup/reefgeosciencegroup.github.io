@@ -8,7 +8,7 @@ body_es: |
   <section class="sec" markdown="1">
 
   <div class="item" markdown="1">
-  <figure class="media"><img src="/assets/img/f624abe804.jpg" alt="" loading="lazy"></figure>
+  <figure class="media" markdown="0"><img src="/assets/img/f624abe804.jpg" alt="" loading="lazy"></figure>
 
   ### 1. Tipos de arrecifes rompeolas del Caribe
 
@@ -26,7 +26,7 @@ body_es: |
   </div>
 
   <div class="item" markdown="1">
-  <figure class="media"><img src="/assets/img/c8d02e78e9.jpg" alt="" loading="lazy"></figure>
+  <figure class="media" markdown="0"><img src="/assets/img/c8d02e78e9.jpg" alt="" loading="lazy"></figure>
 
   ### 2. Control de los huracanes sobre el desarrollo arrecifal
 
@@ -48,7 +48,7 @@ body_es: |
   <section class="sec" markdown="1">
 
   <div class="item" markdown="1">
-  <figure class="media"><img src="/assets/img/07388bde0f.jpg" alt="" loading="lazy"></figure>
+  <figure class="media" markdown="0"><img src="/assets/img/07388bde0f.jpg" alt="" loading="lazy"></figure>
 
   ### 4. Arrecifes dispersos: una nueva clase de arrecife coralino
 
@@ -66,7 +66,7 @@ body_es: |
   </div>
 
   <div class="item" markdown="1">
-  <figure class="media"><img src="/assets/img/f11ddc7964.jpg" alt="" loading="lazy"></figure>
+  <figure class="media" markdown="0"><img src="/assets/img/f11ddc7964.jpg" alt="" loading="lazy"></figure>
 
   ### 3. Autopsia de un arrecife «de postal»
 
@@ -88,7 +88,7 @@ body_es: |
 <section class="sec" markdown="1">
 
 <div class="item" markdown="1">
-<figure class="media"><img src="/assets/img/f624abe804.jpg" alt="" loading="lazy"></figure>
+<figure class="media" markdown="0"><img src="/assets/img/f624abe804.jpg" alt="" loading="lazy"></figure>
 
 ### 1. Caribbean Breakwater Reef Types
 
@@ -106,7 +106,7 @@ Funding: We are looking for grants to continue with this work.
 </div>
 
 <div class="item" markdown="1">
-<figure class="media"><img src="/assets/img/c8d02e78e9.jpg" alt="" loading="lazy"></figure>
+<figure class="media" markdown="0"><img src="/assets/img/c8d02e78e9.jpg" alt="" loading="lazy"></figure>
 
 ### 2. Hurricane-Control on Reef Development
 
@@ -128,7 +128,7 @@ Funding: CONACyT 18879 (2019-2022)
 <section class="sec" markdown="1">
 
 <div class="item" markdown="1">
-<figure class="media"><img src="/assets/img/07388bde0f.jpg" alt="" loading="lazy"></figure>
+<figure class="media" markdown="0"><img src="/assets/img/07388bde0f.jpg" alt="" loading="lazy"></figure>
 
 ### 4. Dispersed Reefs: A new class of Coral Reef
 
@@ -146,7 +146,7 @@ Funding: We are looking for grants to continue with this work.
 </div>
 
 <div class="item" markdown="1">
-<figure class="media"><img src="/assets/img/f11ddc7964.jpg" alt="" loading="lazy"></figure>
+<figure class="media" markdown="0"><img src="/assets/img/f11ddc7964.jpg" alt="" loading="lazy"></figure>
 
 ### 3. Autopsy of a 'Pin-Up' Reef
 

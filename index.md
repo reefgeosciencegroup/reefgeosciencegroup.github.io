@@ -26,7 +26,7 @@ body_es: |
   <section class="sec" markdown="1">
 
   <div class="item" markdown="1">
-  <figure class="media"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/yoHiFKQZhg4" title="YouTube video" allowfullscreen loading="lazy"></iframe></div></figure>
+  <figure class="media" markdown="0"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/yoHiFKQZhg4" title="YouTube video" allowfullscreen loading="lazy"></iframe></div></figure>
 
   ### Perfilado del subsuelo con tomografía geoeléctrica
 
@@ -56,7 +56,7 @@ That is why we have built this website—it gives direct access to all the scien
 <section class="sec" markdown="1">
 
 <div class="item" markdown="1">
-<figure class="media"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/yoHiFKQZhg4" title="YouTube video" allowfullscreen loading="lazy"></iframe></div></figure>
+<figure class="media" markdown="0"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/yoHiFKQZhg4" title="YouTube video" allowfullscreen loading="lazy"></iframe></div></figure>
 
 ### Subsurface Profiling with Geoelectric Tomography
 

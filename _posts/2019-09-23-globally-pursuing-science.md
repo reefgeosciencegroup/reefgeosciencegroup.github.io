@@ -17,7 +17,7 @@ body_es: |
   <section class="sec" markdown="1">
 
   <div class="item" markdown="1">
-  <figure class="media"><img src="/assets/img/6b985e71de.jpg" alt="" loading="lazy"><img src="/assets/img/60fe99fa48.jpg" alt="" loading="lazy"></figure>
+  <figure class="media" markdown="0"><img src="/assets/img/6b985e71de.jpg" alt="" loading="lazy"><img src="/assets/img/60fe99fa48.jpg" alt="" loading="lazy"></figure>
 
   <p class="lead" markdown="span">Todos sabemos que uno de los pocos privilegios de ser científico es volar cada año a congresos nacionales o internacionales. Una vez allí, damos una presentación de 10-15 minutos sobre lo que supuestamente hemos descubierto o avanzado. Y cuando nos presionan, afirmamos que los congresos son fundamentales para hacer redes con otros científicos. Pero en realidad todos sabemos que es un pequeño engaño para viajar un poco y enterarnos de quién hace qué. Para decirlo sin rodeos, en muchos casos es turismo científico.</p>
 
@@ -47,7 +47,7 @@ body_es: |
 <section class="sec" markdown="1">
 
 <div class="item" markdown="1">
-<figure class="media"><img src="/assets/img/6b985e71de.jpg" alt="" loading="lazy"><img src="/assets/img/60fe99fa48.jpg" alt="" loading="lazy"></figure>
+<figure class="media" markdown="0"><img src="/assets/img/6b985e71de.jpg" alt="" loading="lazy"><img src="/assets/img/60fe99fa48.jpg" alt="" loading="lazy"></figure>
 
 <p class="lead" markdown="span">We all know that one of the few perks of being a scientist is flying off to local or international meetings every year. Once there, we give a 10-15 minute presentation on what we’ve supposedly discovered or made progress on. And when pressed, we claim the meetings are critical to network with other scientists. But in reality we all know it’s a bit of a scam to do some travelling and find out who’s doing what. To put things bluntly, in many cases, it’s science tourism.</p>
 

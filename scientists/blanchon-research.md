@@ -36,7 +36,7 @@ body_es: |
   <section class="sec" markdown="1">
 
   <div class="item" markdown="1">
-  <figure class="media"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/HaFZLjRLLn8" title="YouTube video" allowfullscreen loading="lazy"></iframe></div></figure>
+  <figure class="media" markdown="0"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/HaFZLjRLLn8" title="YouTube video" allowfullscreen loading="lazy"></iframe></div></figure>
 
   #### El origen de los tipos de arrecife de Darwin
 
@@ -48,7 +48,7 @@ body_es: |
   <section class="sec" markdown="1">
 
   <div class="item" markdown="1">
-  <figure class="media"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Au_79Y3xsK0" title="YouTube video" allowfullscreen loading="lazy"></iframe></div></figure>
+  <figure class="media" markdown="0"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Au_79Y3xsK0" title="YouTube video" allowfullscreen loading="lazy"></iframe></div></figure>
 
   #### Acreción arrecifal retrógrada
 
@@ -60,7 +60,7 @@ body_es: |
   <section class="sec" markdown="1">
 
   <div class="item" markdown="1">
-  <figure class="media"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/dIr67dFwtO4" title="YouTube video" allowfullscreen loading="lazy"></iframe></div></figure>
+  <figure class="media" markdown="0"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/dIr67dFwtO4" title="YouTube video" allowfullscreen loading="lazy"></iframe></div></figure>
 
   #### La clasificación de los arrecifes coralinos del Caribe
 
@@ -188,7 +188,7 @@ Above all I want them to apply their critical-thinking skills not only in advanc
 <section class="sec" markdown="1">
 
 <div class="item" markdown="1">
-<figure class="media"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/HaFZLjRLLn8" title="YouTube video" allowfullscreen loading="lazy"></iframe></div></figure>
+<figure class="media" markdown="0"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/HaFZLjRLLn8" title="YouTube video" allowfullscreen loading="lazy"></iframe></div></figure>
 
 #### The Origin of Darwin's Reef Types
 
@@ -200,7 +200,7 @@ This video describes our research on IODP reef cores drilled off the South-Pacif
 <section class="sec" markdown="1">
 
 <div class="item" markdown="1">
-<figure class="media"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Au_79Y3xsK0" title="YouTube video" allowfullscreen loading="lazy"></iframe></div></figure>
+<figure class="media" markdown="0"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Au_79Y3xsK0" title="YouTube video" allowfullscreen loading="lazy"></iframe></div></figure>
 
 #### Retrograde Reef Accretion
 
@@ -212,7 +212,7 @@ This video explores the anatomy of a Yucatan fringing reef and outlines a model 
 <section class="sec" markdown="1">
 
 <div class="item" markdown="1">
-<figure class="media"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/dIr67dFwtO4" title="YouTube video" allowfullscreen loading="lazy"></iframe></div></figure>
+<figure class="media" markdown="0"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/dIr67dFwtO4" title="YouTube video" allowfullscreen loading="lazy"></iframe></div></figure>
 
 #### The classification of Caribbean Coral Reefs
 

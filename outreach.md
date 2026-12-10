@@ -14,7 +14,7 @@ body_es: |
   <section class="sec" markdown="1">
 
   <div class="item" markdown="1">
-  <figure class="media"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/HaFZLjRLLn8" title="YouTube video" allowfullscreen loading="lazy"></iframe></div></figure>
+  <figure class="media" markdown="0"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/HaFZLjRLLn8" title="YouTube video" allowfullscreen loading="lazy"></iframe></div></figure>
 
   ### Origen de los tipos de arrecife de Darwin
 
@@ -22,7 +22,7 @@ body_es: |
   </div>
 
   <div class="item" markdown="1">
-  <figure class="media"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Au_79Y3xsK0" title="YouTube video" allowfullscreen loading="lazy"></iframe></div></figure>
+  <figure class="media" markdown="0"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Au_79Y3xsK0" title="YouTube video" allowfullscreen loading="lazy"></iframe></div></figure>
 
   ### Control de los huracanes sobre la construcción arrecifal
 
@@ -52,7 +52,7 @@ body_es: |
 <section class="sec" markdown="1">
 
 <div class="item" markdown="1">
-<figure class="media"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/HaFZLjRLLn8" title="YouTube video" allowfullscreen loading="lazy"></iframe></div></figure>
+<figure class="media" markdown="0"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/HaFZLjRLLn8" title="YouTube video" allowfullscreen loading="lazy"></iframe></div></figure>
 
 ### Origin of Darwin's Reefs Types
 
@@ -60,7 +60,7 @@ body_es: |
 </div>
 
 <div class="item" markdown="1">
-<figure class="media"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Au_79Y3xsK0" title="YouTube video" allowfullscreen loading="lazy"></iframe></div></figure>
+<figure class="media" markdown="0"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Au_79Y3xsK0" title="YouTube video" allowfullscreen loading="lazy"></iframe></div></figure>
 
 ### Control of Hurricanes on Reef Building
 
