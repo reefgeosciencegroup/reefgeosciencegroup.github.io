@@ -12,7 +12,6 @@ permalink: pretty
 exclude:
   - README.md
   - .pages.yml
-  - geoportal/logs
 defaults:
   - scope: { path: "" }
     values: { layout: page }

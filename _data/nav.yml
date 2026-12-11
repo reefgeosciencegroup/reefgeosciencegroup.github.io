@@ -17,6 +17,7 @@
   url: /data/
   children:
     - { en: Geoportal, es: Geoportal, url: /geoportal/ }
+    - { en: Our data in a glimpse, es: Nuestros datos de un vistazo, url: /geoportal/caribe/ }
 - { en: Classes, es: Clases, url: /classes/ }
 - { en: Outreach, es: Divulgación, url: /outreach/ }
 - { en: Blog, es: Blog, url: /blog/ }
